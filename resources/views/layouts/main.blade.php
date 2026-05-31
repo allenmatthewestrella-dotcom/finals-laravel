@@ -91,7 +91,7 @@
         <div class="cv-brand-icon">
             <i class="bi bi-camera-reels-fill text-white" style="font-size:16px"></i>
         </div>
-        <span class="cv-brand-name">CineVault</span>
+        <span class="cv-brand-name">CineLogs</span>
     </a>
 
     <div class="cv-nav-label">Main Menu</div>
